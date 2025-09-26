@@ -1,0 +1,25 @@
+import React from 'react'
+import Navbar from './../Navbar/Navbar';
+import Footer from './../Footer/Footer';
+import { Outlet } from 'react-router-dom';
+
+export default function Layout() {
+  return (
+    
+    <>
+    
+    {/* <Navbar/> */}
+    
+
+    <div className="bg-[#F2F4F7] min-h-screen overflow-auto">
+
+    <Outlet/>
+
+    </div>
+
+
+    {/* <Footer/> */}
+    
+    </>
+  )
+}
